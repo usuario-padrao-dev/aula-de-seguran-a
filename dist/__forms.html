@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulário de Feedback — DermSim 3D</title>
+  </head>
+  <body>
+    <!-- Esqueleto estático oculto exigido pela Netlify para detectar o formulário React com anexo de imagem -->
+    <form
+      name="feedback-dermsim"
+      method="POST"
+      enctype="multipart/form-data"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="feedback-dermsim" />
+      <input type="text" name="bot-field" />
+      <input type="hidden" name="subject" value="DermSim 3D — Novo Feedback" />
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="topicos" />
+      <textarea name="mensagem"></textarea>
+      <input type="file" name="anexo" />
+    </form>
+  </body>
+</html>
